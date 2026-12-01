@@ -50,7 +50,7 @@ kobold-mca-miner --list                                                # the GPU
 
 - CPU (Intel i5-14600KF), Windows: tested on Kobold Pool's mainnet pool.
 - AMD RX 9070 XT (OpenCL), Windows: tested.
-- NVIDIA (CUDA): built, **not tested on a real card yet**. Please tell us how it goes (Discord or koboldpool.com/contact).
+- NVIDIA RTX 2060 (CUDA), Linux: tested, ~2,260 H/s.
 
 ## Speeds
 
@@ -58,6 +58,7 @@ kobold-mca-miner --list                                                # the GPU
 |---|---|
 | Intel i5-14600KF, 8 threads | ~1,200 |
 | RX 9070 XT, `--batch 512`, while another miner used the card | ~2,900 |
+| RTX 2060 (CUDA) | ~2,260 |
 
 ## License
 
