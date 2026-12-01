@@ -1,5 +1,7 @@
 # kobold-mca-miner
 
+> **Moved:** Mercatura mining is now part of [koboldpool-miner](https://github.com/koboldpool/koboldpool-miner/releases/latest) (0.3.0+), our one miner for NEB, BOUND and MCA. Please use that one; this standalone miner gets no updates.
+
 Kobold Pool's miner for **Mercatura (MCA)**. Mines MercaHash V2 on the CPU, NVIDIA cards (CUDA) and AMD cards
 (OpenCL). Only the normal graphics driver is needed.
 
