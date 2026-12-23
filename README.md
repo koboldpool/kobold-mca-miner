@@ -1,5 +1,7 @@
 # kobold-mca-miner
 
+> **23 Dec 2026:** we re-uploaded this repository to clean up its history, so download counts and release dates started over. The miners themselves are unchanged. You can check your download against `SHA256SUMS` in the release.
+
 > **Moved:** Mercatura mining is now part of [koboldpool-miner](https://github.com/koboldpool/koboldpool-miner/releases/latest) (0.3.0+), our one miner for NEB, BOUND and MCA. Please use that one; this standalone miner gets no updates.
 
 Kobold Pool's miner for **Mercatura (MCA)**. Mines MercaHash V2 on the CPU, NVIDIA cards (CUDA) and AMD cards
